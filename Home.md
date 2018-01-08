@@ -72,7 +72,7 @@ We see great potential in bio-energy with carbon capture and storage, especially
 2.7 **Digital assets**
 The current cryptocurrency market capitalization of roughly $800 billion offers investors the opportunity to diversify their digital assets. Space Alpha Tokens tap into this market, and at the same time finances renewable energy sources and relevant projects, for instance maintenance tasks.
 
-3. **Capabilities**
+3. ## Capabilities
 A healthy token ecosystem is vital for investors, and for the prospects and capabilities of Space Alpha's investment portfolio. The vitality of the economic SAT network depends foremost on market value, and our success in directing funds. We are committed to the development of the required analytic applications, as well as a strong vetting process. The Space Alpha Board of Advisors, and existing results and track records, guide our decisions in how to financially improve roll-out and manufacturing of low-carbon technologies.
 
 3.1 **The Space Alpha Token ecosystem**
