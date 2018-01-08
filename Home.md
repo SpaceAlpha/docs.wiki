@@ -42,19 +42,19 @@ Watch recent overview of the current climate state in this video summary.
 1. The IPCC Fifth Assessment Report concluded that "It is extremely likely that human influence has been the dominant cause of the observed warming since the mid-20th century." p.17 https://www.ipcc.ch/pdf/assessment-report/ar5/wg1/WG1AR5_TS_FINAL.pdf  The largest human influence has been the emission of greenhouse gases such as carbon dioxide, methane and nitrous oxide. p.89 https://www.ipcc.ch/pdf/assessment-report/ar5/wg1/WG1AR5_SPM_FINAL.pdf
 
 2. ## Vision
-2.1 ### Introduction to Space Alpha
+2.1 **Introduction to Space Alpha**
 Space Alpha Tokens (SAT) are a Ethereum token currency based on smart contracts, with the goal to combine financing and the goal to achieve emissions reductions on a global scale. Space Alpha was founded in January 2018, and is headquartered in Berlin, Germany. Space Alpha plans an initial offering of a small amount of tokens prior to the Initial Coin Offering (ICO), during 2018.  Current efforts center around extending our team with more qualified experts, and to  establish our business operations.
 
-2.2 ### Our vision of the low-carbon economy
+2.2 **Our vision of the low-carbon economy**
 Processes or technologies that produce substantially lower amounts of carbon dioxide emissions than is emitted from conventional fossil fuel power generation, or from processes in a production or supply chain, or through packaging and the related waste management. Low-carbon economy for Space Alpha includes power generation sources such as wind and solar power, and process electrification (transportation, power supply, heating). Ideally a carbon neutral or even carbon negative result is achieved, which also depends on a lifecycle evaluation.
 
-2.3 ### Attitudes and engagement
+2.3 **Attitudes and engagement** 
 While there is a majority of people's attitudes towards climate action, it lacks massive deployment and real behavioral change.
 
-2.4 ### Transportation
+2.4 **Transportation**
 Tesla's new lower priced car the Model 3, with over half a million reservations, is delayed for months. Things need to be scaled, and it takes time. However, there other less known car models readily available, but still electric charging station infrastructure might turn potential buyers away. Car sharing or electric charging stations offer many new opportunities, require a new infrastructure, and secure technology, everywhere.
 
-2.5 ### Energy
+2.5 **Energy**
 
 ![Figure 1. Estimated renewable energy share of total final energy consumption (2015). Credit: REN21, Renewables 2017 Global Status Report](https://i0.wp.com/spacealpha.com/wp-content/uploads/2018/01/REN21-Status-of-renewables-global-report_2017-Estimated-Renewable-Energy-Share-Consumption.jpg?resize=300%2C138)
 
@@ -66,21 +66,20 @@ According to the Frankfurt School-UNEP Global Trends in Renewable Energy Investm
 
 The investor hunger for existing wind and solar farms is a strong signal for the world to move to renewables. - Udo Steffens, president of Frankfurt School of Finance & Management
 
-2.6 ### Carbon capture
+2.6 **Carbon capture**
 We see great potential in bio-energy with carbon capture and storage, especially in the industry scale generation of biochar and its byproducts and many benefits. 
 
-2.7 ### Digital assets
+2.7 **Digital assets**
 The current cryptocurrency market capitalization of roughly $800 billion offers investors the opportunity to diversify their digital assets. Space Alpha Tokens tap into this market, and at the same time finances renewable energy sources and relevant projects, for instance maintenance tasks.
 
-3. ### Capabilities
+3. **Capabilities**
 A healthy token ecosystem is vital for investors, and for the prospects and capabilities of Space Alpha's investment portfolio. The vitality of the economic SAT network depends foremost on market value, and our success in directing funds. We are committed to the development of the required analytic applications, as well as a strong vetting process. The Space Alpha Board of Advisors, and existing results and track records, guide our decisions in how to financially improve roll-out and manufacturing of low-carbon technologies.
 
-3.1 ### The Space Alpha Token ecosystem
-3.2 ### Investments
+3.1 **The Space Alpha Token ecosystem**
+3.2 **Investments**
 With growing market capitalization of SAT, opportunities emerge for Space Alpha to direct investments to our transportation, energy, and carbon capture visions. Selected and vetted companies are offered funding, in return they buy SAT for the amount of funds received, but only if they become profitable. In the beginning we will focus or efforts on healthy entities, with a low risk of loses. 
 
 **Ideal example**
-
 A year old startup in Texas which specializes in constructing and maintaining electric vehicle charging stations receives a fund of $10.000 to buy standardized universal charging stations. After a year they report positive results, and begin to buy SAT until they reach $10.000, and transfer them back to our Token fund, returning the investment to Space Alpha. This would require a currency exchange which trades SAT and accepts fiat currency.
 
 If the initial funding stage was a success we might consider the same company for another fund. This time we help to finance the conversation of their vehicle fleet to electric propulsion. Because there are not many strings attached, this model heavily depends on our initial company assessment, a trust model.
@@ -88,15 +87,14 @@ If the initial funding stage was a success we might consider the same company fo
 Another form of investment is to fund a company, without directly returning investment.
 
 **Ideal example**
-
 An established company committed to the production of biochar from waste as a garden soil amendment receives $50.000 to help finance a small scale industrial biochar plant. In return they offer SAT as a payment option to their customers. 
 
-3.3 ### Realisation of Benefits
+3.3 **Realisation of Benefits**
 Benefits manifest through the market capitalization of SAT, and from returning funds and a growing network of companies accepting SAT as a payment option.
 
 
 
-4. Decision making
-5. Opportunities
-6. Token Sale
-7. Team and Advisors
+4.0 Decision making
+5.0 Opportunities
+6.0 Token Sale
+7.0 Team and Advisors
