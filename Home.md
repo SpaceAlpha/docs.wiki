@@ -7,9 +7,9 @@ Incubating, and scaling the emerging low-carbon economy
 A decentralised currency, everybody can obtain, and where each currency holder contributes through his financial decisions to the market value. Depending on the value, opportunities may arise which offer the chance to make investments into the global emerging low carbon economy.
 
 **Table of Contents**
-* 1. Motivation
+* 1.0 Motivation
 
-* 2. **Vision**
+* 2.0 **Vision**
 * 2.1 **Introduction to Space Alpha**
 * 2.2 **Our vision of the low-carbon economy**
 * 2.3 **Attitudes and engagement**
@@ -18,15 +18,15 @@ A decentralised currency, everybody can obtain, and where each currency holder c
 * 2.6 **Carbon capture**
 * 2.7 **Digital assets**
 
-* 3. **Capabilities**
+* 3.0 **Capabilities**
 * 3.1 **The Space Alpha Token ecosystem**
 * 3.2 **Investments**
 * 3.3 **Realisation of Benefits**
 
-* 4. Decision making
-* 5. Opportunities
-* 6. Token Sale
-* 7. Team and Advisors
+* 4.0 Decision making
+* 5.0 Opportunities
+* 6.0 Token Sale
+* 7.0 Team and Advisors
 
 1. ## Motivation
 Most people are aware that our climate is changing with ever increasing carbon emissions. [1] In recent years our understanding has grown, and our civilization today faces multiple threats from a different climate regime, including more extreme weather and sea level rise. At the same time more and more businesses and governments learned that the low-carbon economy creates jobs and opportunities. But process is often slow, especially when looking at our addiction to fossil fuel driven cars, or power generation. Often actions are done with a top-down approach, or delayed.
@@ -55,6 +55,7 @@ While there is a majority of people's attitudes towards climate action, it lac
 Tesla's new lower priced car the Model 3, with over half a million reservations, is delayed for months. Things need to be scaled, and it takes time. However, there other less known car models readily available, but still electric charging station infrastructure might turn potential buyers away. Car sharing or electric charging stations offer many new opportunities, require a new infrastructure, and secure technology, everywhere.
 
 2.5 ### Energy
+
 ![Figure 1. Estimated renewable energy share of total final energy consumption (2015). Credit: REN21, Renewables 2017 Global Status Report](https://i0.wp.com/spacealpha.com/wp-content/uploads/2018/01/REN21-Status-of-renewables-global-report_2017-Estimated-Renewable-Energy-Share-Consumption.jpg?resize=300%2C138)
 
 According to the REN21, Renewables 2017 Global Status Report the amount of solar and wind in the energy mix is still small (Figure 1.). Yet, experts calculate that decarbonization of the electricity system by 2050 is possible and at lower costs than today, based on available technology.
